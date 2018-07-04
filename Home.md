@@ -30,6 +30,6 @@ Time         |  Presenter |  Topic
 11:15-11:40 | Matan      | Theory II - Batch correction, Pathway anaylsis, CNV inference, Pseudotime 
 11:40-12:00 | Matan	     | Hands on  
 12:00-12:40 | Tyler      | Interactive tools for visualization and analysis of scRNA-seq 
-12:40-1:00 |	Matan  | Specialized scRNA-seq applications, available resources, data repositories, and honorable mentions
+12:40-1:00 |	Matan  | Specialized scRNA-seq applications, learning more, available resources, data repositories, etc
 
  
