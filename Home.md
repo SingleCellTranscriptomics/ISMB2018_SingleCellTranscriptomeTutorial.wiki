@@ -21,13 +21,15 @@ Familiarity with basic RNA-Seq data analysis and working knowledge of R.
 The tutorial will utilize web/cloud-based computing infrastructure with all software preinstalled, such that the only user requirement will be a personal laptop with the Google Chrome web browser installed. From within the Chrome web browser, users will access RStudio and additional web-based utilities for computation.
 
 ## Schedule Overview
+Time         |  Presenter |  Topic
+:------------ | :----------: | :------------------------------------------------------------------------------ 
+9:00-9:45 | Ayshwarya  | Introduction - Single cell RNAseq what is it good for?
+9:45-10:15 | Alex       | Theory I - QC and basic analysis 
+10:15-11:00 | Ayshwarya  | Hands on - Basic analyses of scRNA-seq data
+11:00-11:15 |	     | Coffee Break |
+11:15-11:40 | Matan      | Theory II - Batch correction, Pathway anaylsis, CNV inference, Pseudotime 
+11:40-12:00 | Matan	     | Hands on  
+12:00-12:40 | Tyler      | Interactive tools for visualization and analysis of scRNA-seq 
+12:40-1:00 |	Matan  | Specialized scRNA-seq applications, available resources, data repositories, and honorable mentions
 
-```
-9:00-9:45 am	Introduction: Tutorial infrastructure setup; Technologies for scRNA-seq data generation; Description of course datasets, case study and analysis questions
-9:45-10:15 am	Quality-control and preprocessing; introduction to scRNA-seq data structures in R
-10:15-11:00 am	Basic analyses of scRNA-seq data; batch effect correction, clustering and inference of cell-types
-11:00-11:15 am	Coffee Break
-11:15-11:45 am	Cell cluster-based differential expression and pathway analysis
-11:45 am-12:30 pm	Interactive tools for visualization and scRNA-seq analysis
-12:30-1:00 pm	Specialized scRNA-seq applications, currently available resources, and data repositories
-```
+ 
