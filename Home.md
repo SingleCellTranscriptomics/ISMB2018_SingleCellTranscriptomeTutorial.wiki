@@ -25,11 +25,11 @@ Time         |  Presenter |  Topic
 :------------ | :----------: | :------------------------------------------------------------------------------ 
 9:00-9:45 | Ayshwarya  | Introduction - Single cell RNAseq what is it good for?
 9:45-10:15 | Alex       | Theory I - QC and basic analysis 
-10:15-11:00 | Ayshwarya  | Hands on - Basic analyses of scRNA-seq data
+10:15-11:00 | Ayshwarya  | Hands on 1 - Basic analyses of scRNA-seq data
 11:00-11:15 |	     | Coffee Break |
-11:15-11:40 | Matan      | Theory II - Batch correction, Pathway anaylsis, CNV inference, Pseudotime 
-11:40-12:00 | Matan	     | Hands on  
-12:00-12:40 | Tyler      | Interactive tools for visualization and analysis of scRNA-seq 
+11:15-11:40 | Matan      | Theory II - Batch correction, Pathway anaylsis, CNV inference, Diffusion Maps 
+11:40-12:10 | Ayshwarya, Matan	     | Hands on 2 - Cell-type assignment, Diffusion Maps
+12:10-12:40 | Tyler      | Interactive tools for visualization and analysis of scRNA-seq 
 12:40-1:00 |	Matan  | Specialized scRNA-seq applications, learning more, available resources, data repositories, etc
 
  
