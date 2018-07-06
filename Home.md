@@ -32,4 +32,8 @@ Time         |  Presenter |  Topic
 12:10-12:40 | Tyler      | Interactive tools for visualization and analysis of scRNA-seq 
 12:40-1:00 |	Matan  | Specialized scRNA-seq applications, learning more, available resources, data repositories, etc
 
+
+## Misc
+
+Base URL for Rstudio instances:  35.168.111.32
  
