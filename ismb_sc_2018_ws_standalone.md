@@ -25,3 +25,6 @@ and then visit the following link in your web browser:
     http://localhost:8787
 
 The user/password will be the same you used during the on-site workshop.
+
+To stop the docker, type cntrl-c in the terminal window that has the instance running.
+
