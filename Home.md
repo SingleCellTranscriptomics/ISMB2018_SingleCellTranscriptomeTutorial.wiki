@@ -23,7 +23,7 @@ The tutorial will utilize web/cloud-based computing infrastructure with all soft
 ## Schedule Overview
 Time         |  Presenter |  Topic
 :------------ | :----------: | :------------------------------------------------------------------------------ 
-9:00-9:45 | Ayshwarya  | Introduction - Single cell RNAseq what is it good for?
+9:00-9:45 | Ayshwarya  | [Introduction - Single cell RNAseq what is it good for?](https://drive.google.com/file/d/1R7br_p1gxWlSSOYTWErXg3Hk4yT-JbKX/view?usp=sharing)
 9:45-10:15 | Alex       | Theory I - QC and basic analysis 
 10:15-11:00 | Ayshwarya  | Hands on 1 - Basic analyses of scRNA-seq data
 11:00-11:15 |	     | Coffee Break |
