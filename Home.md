@@ -33,7 +33,17 @@ Time         |  Presenter |  Topic
 12:40-1:00 |	Matan  | Specialized scRNA-seq applications, learning more, available resources, data repositories, etc
 
 
-## Misc
+## Instructions for Hands-on Rstudio Practicals
 
-Base URL for Rstudio instances:  35.168.111.32
+All registered participants will be given a unique number on a stickie tab.  
+
+Access your corresponding Rstudio instance from within your web browser (Google Chrome required) at:
+
+    http://35.168.111.32:PortNumber
+
+The PortNumber value you use should be 10000 + 'stickie tab number'.
+
+For example, if your stickie tab number is 61, you would visit:  http://35.168.111.32:10061
+
+
  
