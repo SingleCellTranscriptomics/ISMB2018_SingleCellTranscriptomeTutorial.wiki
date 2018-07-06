@@ -17,4 +17,11 @@ Once Docker is running, you can perform the following operations to begin:
      # unpack the data
      tar xvf ismb_sc2018.pbmcs.tar.gz
 
-     # 
+     # Run docker
+      docker run --rm -it -v $PWD/shared_ro:/home/training/shared_ro:ro -p 8787:8787 trinityctat/scellismb2018
+
+and then visit the following link in your web browser:
+
+    http://localhost:8787
+
+The user/password will be the same you used during the on-site workshop.
