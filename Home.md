@@ -16,8 +16,8 @@ The objective of the tutorial is to provide an overview of the laboratory and co
 
 The single cell toolkits that are the focus of this workshop include:
 
-*  [Seurat](http://satijalab.org/seurat/) developed by [Rahul Satija](https://satijalab.org/people/)
-*  [SingleCellTK](https://compbiomed.github.io/sctk_docs/index.html) from [Evan Johnson's](http://www.bumc.bu.edu/compbiomed/people/faculty/w-evan-johnson/) group.
+*  [Seurat](http://satijalab.org/seurat/) developed by [Rahul Satija and his group at New York Genome Center](https://satijalab.org/people/)
+*  [SingleCellTK](https://compbiomed.github.io/sctk_docs/index.html) from [Evan Johnson and his group at Boston University](http://www.bumc.bu.edu/compbiomed/people/faculty/w-evan-johnson/).
 
 
 ## Audience
