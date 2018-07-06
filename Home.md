@@ -14,6 +14,12 @@ Single cell transcriptomics has emerged as a powerful tool to identify and inter
 
 The objective of the tutorial is to provide an overview of the laboratory and computational challenges involved in generating and analyzing scRNA-seq data. Participants will be introduced to popular molecular technologies for generating scRNA-seq data, and gain hands-on experience with existing software tools and computational methods for its analysis. The tutorial will briefly introduce approaches for preprocessing of scRNA-seq data, including demultiplexing, sequence alignment, and quality control. Then, starting from a cell x gene expression matrix, participants will learn standard methods to infer heterogeneity by identifying clusters of cells and perform analyses to assign cell identity and function. Participants will also be introduced to specialized analytical methods for exploring expression signatures of cell states, cellular differentiation trajectories, inference of cellular localization, and modern methods targeted towards better understanding of cancer biology. Analyses will be performed by executing commands in RStudio as well as leveraging newly developed point-and-click graphical R/Shiny interfaces.
 
+The single cell toolkits that are the focus of this workshop include:
+
+*  [Seurat](http://satijalab.org/seurat/) developed by [Rahul Satija](https://satijalab.org/people/)
+*  [SingleCellTK](https://compbiomed.github.io/sctk_docs/index.html) from [Evan Johnson's](http://www.bumc.bu.edu/compbiomed/people/faculty/w-evan-johnson/) group.
+
+
 ## Audience
 Familiarity with basic RNA-Seq data analysis and working knowledge of R.
 
