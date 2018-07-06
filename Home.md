@@ -45,5 +45,7 @@ The PortNumber value you use should be 10000 + 'stickie tab number'.
 
 For example, if your stickie tab number is 61, you would visit:  http://35.168.111.32:10061
 
+The user/pass will be provided on-site.
+
 
  
