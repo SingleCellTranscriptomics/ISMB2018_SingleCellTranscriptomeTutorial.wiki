@@ -28,7 +28,7 @@ Time         |  Presenter |  Topic
 10:15-11:00 | Ayshwarya  | Hands on 1 - Basic analyses of scRNA-seq data [--Rmd accessed within Rstudio --](https://github.com/SingleCellTranscriptomics/ISMB2018_SingleCellTranscriptomeTutorial/blob/master/src/single_cell_toolkit_lab.Rmd)
 11:00-11:15 |	     | Coffee Break |
 11:15-11:40 | Matan      | [Theory II - Batch correction, Pathway anaylsis, Diffusion Maps](https://github.com/SingleCellTranscriptomics/ISMB2018_SingleCellTranscriptomeTutorial/raw/master/slides/ISMB2018_scRNAseq_tutorial_theory2_v3.pdf) 
-11:40-12:10 | Ayshwarya, Matan	     | Hands on 2 - Cell-type assignment, Diffusion Maps
+11:40-12:10 | Ayshwarya, Matan	     | Hands on 2 - Cell-type assignment, Diffusion Maps [--Rmd accessed within Rstudio --](https://github.com/SingleCellTranscriptomics/ISMB2018_SingleCellTranscriptomeTutorial/blob/master/src/single_cell_toolkit_lab.Rmd)
 12:10-12:40 | Tyler      | [Interactive tools for visualization and analysis of scRNA-seq](https://compbiomed.github.io/sctk_docs/articles/v01-Introduction_to_singleCellTK.html#interactive-analysis) 
 12:40-1:00 |	Matan  | Specialized scRNA-seq applications, learning more, available resources, data repositories, etc
 
