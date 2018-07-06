@@ -47,5 +47,11 @@ For example, if your stickie tab number is 61, you would visit:  http://35.168.1
 
 The user/pass will be provided on-site.
 
+## Running the workshop on your own with a local installation
+
+After the workshop is over, you can revisit this at any time by running it all locally.  
+
+Instructions are available [here](ismb_sc_2018_ws_standalone)
+
 
  
