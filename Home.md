@@ -29,7 +29,7 @@ Time         |  Presenter |  Topic
 11:00-11:15 |	     | Coffee Break |
 11:15-11:40 | Matan      | Theory II - Batch correction, Pathway anaylsis, Diffusion Maps 
 11:40-12:10 | Ayshwarya, Matan	     | Hands on 2 - Cell-type assignment, Diffusion Maps
-12:10-12:40 | Tyler      | Interactive tools for visualization and analysis of scRNA-seq 
+12:10-12:40 | Tyler      | [Interactive tools for visualization and analysis of scRNA-seq](https://compbiomed.github.io/sctk_docs/articles/v01-Introduction_to_singleCellTK.html#interactive-analysis) 
 12:40-1:00 |	Matan  | Specialized scRNA-seq applications, learning more, available resources, data repositories, etc
 
 
