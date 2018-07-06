@@ -49,7 +49,7 @@ Access your corresponding Rstudio instance from within your web browser (Google 
 
 The PortNumber value you use should be 10000 + 'stickie tab number'.
 
-For example, if your stickie tab number is 61, you would visit:  http://35.168.111.32:10061
+>Be sure to use only your number, otherwise there will be conflicts and it won't work. 
 
 The user/pass will be provided on-site.
 
